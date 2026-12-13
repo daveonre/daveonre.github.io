@@ -3,6 +3,8 @@ name: Deploy Portfolio to Cloudflare Pages
 on:
   push:
     branches: ["main"]
+  # when needed, you can also trigger this workflow manually from the Actions tab in GitHub
+  workflow_dispatch:
 
 jobs:
   deploy:
